@@ -118,9 +118,4 @@
     $('status').textContent = 'Send the draft from your email app. If none opened, email info@viints.com.';
     location.href = `mailto:info@viints.com?subject=${encodeURIComponent('Inquiry: ' + v('product'))}&body=${encodeURIComponent(body)}`;
   });
-  $('copy').addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText('info@viints.com'); $('copy').textContent = 'Copied'; }
-    catch { $('copy').textContent = 'Select the address to copy'; }
-    setTimeout(() => { $('copy').textContent = 'Copy'; }, 2500);
-  });
 })();
